@@ -1,0 +1,8 @@
+# Obsidian
+.obsidian/
+.DS_Store
+Thumbs.db
+
+# Temporary
+*.tmp
+*.bak
